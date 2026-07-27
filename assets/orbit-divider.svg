@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="74" viewBox="0 0 1200 74" role="img" aria-label="Orbital section divider">
+  <defs>
+    <linearGradient id="l" x1="0" x2="1">
+      <stop offset="0" stop-color="#0b1224" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#30dfff"/>
+      <stop offset=".75" stop-color="#8d72ff"/>
+      <stop offset="1" stop-color="#0b1224" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="1200" height="74" fill="transparent"/>
+  <line x1="40" y1="37" x2="1160" y2="37" stroke="url(#l)" stroke-width="2"/>
+  <line x1="300" y1="37" x2="900" y2="37" stroke="url(#l)" stroke-width="8" opacity=".18" filter="url(#g)"/>
+  <circle cx="600" cy="37" r="9" fill="#071528" stroke="#70efff" stroke-width="2"/>
+  <circle cx="600" cy="37" r="3" fill="#ffffff"/>
+  <circle cx="477" cy="37" r="3" fill="#56dbff"/>
+  <circle cx="723" cy="37" r="3" fill="#9f82ff"/>
+</svg>

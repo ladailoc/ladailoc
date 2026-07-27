@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">La Dai Loc — Java Backend Developer</title>
+  <desc id="desc">Space mission control themed profile header</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030712"/>
+      <stop offset="0.48" stop-color="#07152d"/>
+      <stop offset="1" stop-color="#0b1025"/>
+    </linearGradient>
+    <radialGradient id="earth" cx="38%" cy="32%" r="70%">
+      <stop offset="0" stop-color="#9ffcff"/>
+      <stop offset="0.28" stop-color="#28d7ff"/>
+      <stop offset="0.62" stop-color="#1b66d9"/>
+      <stop offset="1" stop-color="#081b55"/>
+    </radialGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#62f6ff"/>
+      <stop offset="0.52" stop-color="#4fb4ff"/>
+      <stop offset="1" stop-color="#9d7bff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#68b8ff" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="430" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="430" rx="26" fill="url(#grid)"/>
+  <path d="M0 345 C230 280 380 420 630 330 C850 250 1010 320 1200 235" fill="none" stroke="#1bd8ff" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M0 365 C260 300 430 440 690 348 C900 274 1040 340 1200 270" fill="none" stroke="#8e6bff" stroke-opacity=".13" stroke-width="2"/>
+
+  <g opacity=".9">
+    <circle cx="70" cy="60" r="2" fill="#fff"/>
+    <circle cx="150" cy="105" r="1.5" fill="#89efff"/>
+    <circle cx="250" cy="48" r="1.4" fill="#fff"/>
+    <circle cx="350" cy="120" r="1.7" fill="#b6a2ff"/>
+    <circle cx="510" cy="58" r="1.6" fill="#fff"/>
+    <circle cx="700" cy="84" r="1.2" fill="#79dcff"/>
+    <circle cx="825" cy="42" r="1.8" fill="#fff"/>
+    <circle cx="1045" cy="72" r="1.5" fill="#9aefff"/>
+    <circle cx="1140" cy="130" r="1.4" fill="#fff"/>
+    <circle cx="930" cy="200" r="1.2" fill="#baa6ff"/>
+    <circle cx="760" cy="250" r="1.4" fill="#fff"/>
+    <circle cx="105" cy="260" r="1.5" fill="#75e7ff"/>
+  </g>
+
+  <g transform="translate(890 215)">
+    <circle r="128" fill="#1b8fff" opacity=".08" filter="url(#soft)"/>
+    <ellipse rx="168" ry="54" fill="none" stroke="#55dfff" stroke-opacity=".45" stroke-width="1.5" transform="rotate(-16)"/>
+    <ellipse rx="142" ry="42" fill="none" stroke="#9078ff" stroke-opacity=".35" stroke-width="1.5" transform="rotate(22)"/>
+    <circle r="88" fill="url(#earth)" filter="url(#glow)"/>
+    <path d="M-62 -38 C-30 -63 6 -52 24 -33 C45 -13 72 -4 80 16 C55 10 38 19 24 38 C5 61 -28 57 -47 35 C-60 20 -77 6 -80 -10Z" fill="#7fffd4" opacity=".48"/>
+    <path d="M-15 -74 C15 -70 47 -50 62 -25 C35 -33 12 -26 -4 -9 C-22 7 -37 2 -45 -11 C-55 -28 -42 -58 -15 -74Z" fill="#c7fff2" opacity=".28"/>
+    <circle cx="126" cy="-23" r="7" fill="#fff"/>
+    <circle cx="126" cy="-23" r="18" fill="none" stroke="#65edff" stroke-opacity=".5"/>
+  </g>
+
+  <g transform="translate(62 62)">
+    <rect width="246" height="34" rx="17" fill="#0a1c35" stroke="#45ddff" stroke-opacity=".55"/>
+    <circle cx="20" cy="17" r="5" fill="#51f6a9" filter="url(#glow)"/>
+    <text x="36" y="22" fill="#b9faff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2">MISSION CONTROL // ONLINE</text>
+  </g>
+
+  <g transform="translate(62 134)">
+    <text x="0" y="0" fill="#8deeff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="4">SOFTWARE ENGINEER · JAVA BACKEND</text>
+    <text x="0" y="72" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="800" letter-spacing="1">LA DAI LOC</text>
+    <rect x="0" y="96" width="560" height="4" rx="2" fill="url(#cyan)" filter="url(#glow)"/>
+    <text x="0" y="142" fill="#b9c9e8" font-family="Arial, Helvetica, sans-serif" font-size="21">Engineering reliable systems for real-world missions.</text>
+  </g>
+
+  <g transform="translate(62 342)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <g>
+      <text y="0" fill="#7188ad" font-size="11" letter-spacing="1">PRIMARY STACK</text>
+      <text y="23" fill="#dffaff" font-size="14">JAVA · SPRING BOOT · REACT · REDIS</text>
+    </g>
+    <g transform="translate(365 0)">
+      <text y="0" fill="#7188ad" font-size="11" letter-spacing="1">BASE</text>
+      <text y="23" fill="#dffaff" font-size="14">QUY NHON · UTC+07</text>
+    </g>
+  </g>
+
+  <path d="M1158 36h-52M1158 36v52M42 394h52M42 394v-52" fill="none" stroke="#64e8ff" stroke-opacity=".55" stroke-width="2"/>
+</svg>

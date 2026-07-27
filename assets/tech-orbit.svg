@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-labelledby="title desc">
+  <title id="title">Technology systems map</title>
+  <desc id="desc">A mission control style technology orbit showing backend, frontend, data, and engineering tools.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050a16"/>
+      <stop offset="1" stop-color="#0a1430"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#2de2ff"/>
+      <stop offset="1" stop-color="#9d77ff"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#77b7ff" stroke-opacity=".06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="410" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="410" rx="24" fill="url(#grid)"/>
+  <text x="48" y="52" fill="#8eeeff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">FLIGHT SYSTEMS // TECHNOLOGY MAP</text>
+
+  <g transform="translate(600 220)">
+    <ellipse rx="475" ry="145" fill="none" stroke="url(#line)" stroke-opacity=".28" stroke-width="1.5"/>
+    <ellipse rx="345" ry="105" fill="none" stroke="#4bcbff" stroke-opacity=".22" stroke-width="1.5" transform="rotate(-10)"/>
+    <circle r="72" fill="#0c203d" stroke="#64e8ff" stroke-width="2" filter="url(#glow)"/>
+    <text text-anchor="middle" y="-8" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">JAVA</text>
+    <text text-anchor="middle" y="19" fill="#8cecff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1">CORE SYSTEM</text>
+
+    <g transform="translate(-400 -52)">
+      <circle r="46" fill="#0a1a33" stroke="#4bdfff" stroke-width="1.5"/>
+      <text text-anchor="middle" y="-4" fill="#fff" font-family="Arial" font-size="17" font-weight="700">SPRING</text>
+      <text text-anchor="middle" y="17" fill="#91dcff" font-family="Arial" font-size="11">BOOT · SECURITY</text>
+    </g>
+    <g transform="translate(-238 108)">
+      <circle r="43" fill="#0a1a33" stroke="#63e5c2" stroke-width="1.5"/>
+      <text text-anchor="middle" y="-3" fill="#fff" font-family="Arial" font-size="17" font-weight="700">MYSQL</text>
+      <text text-anchor="middle" y="17" fill="#91dcff" font-family="Arial" font-size="11">JPA · FLYWAY</text>
+    </g>
+    <g transform="translate(0 -118)">
+      <circle r="43" fill="#0a1a33" stroke="#ff6f82" stroke-width="1.5"/>
+      <text text-anchor="middle" y="-3" fill="#fff" font-family="Arial" font-size="17" font-weight="700">REDIS</text>
+      <text text-anchor="middle" y="17" fill="#91dcff" font-family="Arial" font-size="11">CACHE · STREAMS</text>
+    </g>
+    <g transform="translate(265 104)">
+      <circle r="43" fill="#0a1a33" stroke="#6fc9ff" stroke-width="1.5"/>
+      <text text-anchor="middle" y="-3" fill="#fff" font-family="Arial" font-size="17" font-weight="700">REACT</text>
+      <text text-anchor="middle" y="17" fill="#91dcff" font-family="Arial" font-size="11">TYPESCRIPT</text>
+    </g>
+    <g transform="translate(410 -45)">
+      <circle r="46" fill="#0a1a33" stroke="#9a7dff" stroke-width="1.5"/>
+      <text text-anchor="middle" y="-4" fill="#fff" font-family="Arial" font-size="17" font-weight="700">DOCKER</text>
+      <text text-anchor="middle" y="17" fill="#91dcff" font-family="Arial" font-size="11">GIT · CI/CD</text>
+    </g>
+
+    <circle cx="-400" cy="-52" r="5" fill="#fff" filter="url(#glow)"/>
+    <circle cx="-238" cy="108" r="5" fill="#fff" filter="url(#glow)"/>
+    <circle cx="0" cy="-118" r="5" fill="#fff" filter="url(#glow)"/>
+    <circle cx="265" cy="104" r="5" fill="#fff" filter="url(#glow)"/>
+    <circle cx="410" cy="-45" r="5" fill="#fff" filter="url(#glow)"/>
+  </g>
+
+  <text x="48" y="378" fill="#6f86aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    API DESIGN · AUTHENTICATION · DATA CONSISTENCY · PERFORMANCE · TESTING · DEPLOYMENT
+  </text>
+</svg>
