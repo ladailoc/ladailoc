@@ -1,280 +1,97 @@
 <div align="center">
 
-<img src="./assets/mission-header.svg" width="100%" alt="La Dai Loc — Backend & Systems Engineer">
-
-<br><br>
-
-<a href="mailto:ladailoc9a3@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-0B1224?style=for-the-badge&logo=gmail&logoColor=55E7FF&labelColor=071426" alt="Email">
+<a href="https://github.com/ladailoc">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=95&lines=La+Dai+Loc+%E2%80%94+Java+Backend+%26+Full-Stack+Engineer;Modular+Monoliths+%C2%B7+Workflow+Engines+%C2%B7+Clean+Architecture" alt="Typing SVG" />
 </a>
-<a href="https://www.linkedin.com/in/la-dai-loc-2b6013313">
-  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0B1224?style=for-the-badge&logo=linkedin&logoColor=55E7FF&labelColor=071426" alt="LinkedIn">
-</a>
-<a href="https://github.com/ladailoc?tab=repositories">
-  <img src="https://img.shields.io/badge/REPOSITORIES-47%20PUBLIC-0B1224?style=for-the-badge&logo=github&logoColor=55E7FF&labelColor=071426" alt="Repositories">
-</a>
-
-</div>
-
-<img src="./assets/orbit-divider.svg" width="100%" alt="Section divider">
-
-<h2><code>01 // OPERATOR PROFILE</code></h2>
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-<h3>Hi, I'm <strong>Lộc</strong> 👋</h3>
 
 <p>
-I am a <strong>Software Engineering graduate from Quy Nhon University</strong> specializing in
-<strong>Java Backend &amp; Systems Engineering</strong> — building modular server architectures,
-stateful workflow runtimes, and end-to-end full-stack platforms.
-</p>
-
-<p>
-Rather than stopping at basic CRUD, I focus on <strong>engineering rigor</strong>: enforcing
-package boundaries with <strong>ArchUnit</strong>, evolving schemas safely with <strong>Flyway</strong>,
-verifying persistence against real <strong>PostgreSQL via Testcontainers</strong>, and designing
-resilient async execution with durable outbox &amp; retry mechanics.
-</p>
-
-<ul>
-  <li><strong>Primary Direction:</strong> Java Backend / Full-Stack Software Engineer</li>
-  <li><strong>Backend Core:</strong> Java 21, Spring Boot, Spring Security, JPA, Flyway, PostgreSQL</li>
-  <li><strong>Frontend &amp; AI:</strong> Next.js, React, TypeScript, React Flow, Python (FastAPI, YOLOv11)</li>
-  <li><strong>CS Foundation:</strong> 159+ C++ solutions across CSES &amp; Olympic problem sets</li>
-</ul>
-
-</td>
-<td width="42%" valign="top">
-
-<h3><code>SYSTEM TELEMETRY</code></h3>
-
-<pre>
-CALLSIGN   : LADAILOC
-ROLE       : BACKEND / FULL-STACK ENGINEER
-BASE       : QUY NHON, VIETNAM (UTC+07)
-STATUS     : OPEN TO OPPORTUNITIES
-</pre>
-
-<h3><code>VERIFIED SIGNALS</code></h3>
-
-<pre>
-WORKFLOW ENGINE : 744 JAVA + 114 TS FILES
-BOUNDARY GATES  : ARCHUNIT + SPOTLESS
-DB DISCIPLINE   : FLYWAY + PG17 + UTC
-TESTING         : TESTCONTAINERS + VITEST
-ALGORITHMS      : 71 CSES + 88 OLYMPIC C++
-</pre>
-
-</td>
-</tr>
-</table>
-
-<img src="./assets/orbit-divider.svg" width="100%" alt="Section divider">
-
-<h2><code>02 // ENGINEERING DEPTH</code></h2>
-
-<div align="center">
-  <sub>Architectural practices and code quality standards implemented across my repositories.</sub>
-</div>
-
-<br>
-
-<img src="./assets/engineering-blueprint.svg" width="100%" alt="Engineering blueprint showing Modular Architecture, Durable Persistence, and Security & CS Foundations">
-
-<br><br>
-
-<div align="center">
-  <strong>Inspect the engineering directly in code:</strong><br><br>
-  <a href="https://github.com/ladailoc/workflow_builder/blob/master/docs/architecture.md">
-    <img src="https://img.shields.io/badge/DOC-MODULAR%20ARCHITECTURE-0B1224?style=flat-square&logo=bookstack&logoColor=3DE7FF&labelColor=071426" alt="Architecture Doc">
+  <a href="mailto:ladailoc9a3@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ladailoc9a3%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
-  <a href="https://github.com/ladailoc/workflow_builder/tree/master/backend/src/test/java/com/fpt/workflow">
-    <img src="https://img.shields.io/badge/TESTS-ARCHUNIT%20%26%20TESTCONTAINERS-0B1224?style=flat-square&logo=junit5&logoColor=50F5A6&labelColor=071426" alt="ArchUnit & Integration Tests">
+  <a href="https://www.linkedin.com/in/la-dai-loc-2b6013313">
+    <img src="https://img.shields.io/badge/LinkedIn-La%20Dai%20Loc-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/ladailoc/workflow_builder/tree/master/backend/src/main/resources/db/migration">
-    <img src="https://img.shields.io/badge/DB-FLYWAY%20MIGRATIONS-0B1224?style=flat-square&logo=postgresql&logoColor=3DE7FF&labelColor=071426" alt="Flyway Migrations">
-  </a>
-  <a href="https://github.com/ladailoc/CSES_Solutions">
-    <img src="https://img.shields.io/badge/DSA-CSES%20C%2B%2B%20SOLUTIONS-0B1224?style=flat-square&logo=cplusplus&logoColor=C084FC&labelColor=071426" alt="CSES Solutions">
-  </a>
-</div>
-
-<img src="./assets/orbit-divider.svg" width="100%" alt="Section divider">
-
-<h2><code>03 // SELECTED MISSIONS</code></h2>
-
-<div align="center">
-  <sub>Flagship builds covering workflow engines, edge-cloud computer vision, RBAC systems, and team delivery.</sub>
-</div>
-
-<br>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ladailoc/workflow_builder">
-  <img src="./assets/project-workflow.svg" width="100%" alt="Workflow Platform">
-</a>
-<p align="center">
-  <a href="https://github.com/ladailoc/workflow_builder"><strong>SOURCE</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/ladailoc/workflow_builder/blob/master/docs/architecture.md"><strong>ARCHITECTURE</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/ladailoc/workflow_builder/tree/master/UI"><strong>UI SCREENS</strong></a>
-</p>
-</td>
-
-<td width="50%" valign="top">
-<a href="https://github.com/ladailoc/KLTN">
-  <img src="./assets/project-kltn.svg" width="100%" alt="Driver Behavior Hybrid">
-</a>
-<p align="center">
-  <a href="https://github.com/ladailoc/KLTN"><strong>SOURCE</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/ladailoc/KLTN/tree/master/backend"><strong>FASTAPI + AI</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/ladailoc/KLTN/tree/master/frontend"><strong>DASHBOARD</strong></a>
-</p>
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ladailoc/digital-library-system">
-  <img src="./assets/project-library.svg" width="100%" alt="Digital Library System">
-</a>
-<p align="center">
-  <a href="https://github.com/ladailoc/digital-library-system"><strong>VIEW REPOSITORY</strong></a>
-</p>
-</td>
-
-<td width="50%" valign="top">
-<a href="https://github.com/ladailoc/opsflow">
-  <img src="./assets/project-opsflow.svg" width="100%" alt="OpsFlow Support System">
-</a>
-<p align="center">
-  <a href="https://github.com/ladailoc/opsflow"><strong>VIEW REPOSITORY</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/ladailoc/opsflow/tree/dev/docs"><strong>SPECS &amp; WBS</strong></a>
-</p>
-</td>
-</tr>
-</table>
-
-<details>
-<summary><strong>📡 Additional Engineering Archive (Full-Stack, .NET, &amp; Competitive Programming)</strong></summary>
-<br>
-
-| Project | Focus &amp; Stack | Highlights |
-| :--- | :--- | :--- |
-| **Personal Calendar System** ([FE](https://github.com/ladailoc/personal-calendar-system-fe) · [BE](https://github.com/ladailoc/personal-calendar-system-be)) | TypeScript · Node.js · Express 5 · MongoDB · Socket.IO | OAuth 2.0 (Google/Facebook), JWT auth, rate limiting, reminders, Cloudinary |
-| **Spotify Full-stack** ([FE](https://github.com/ladailoc/spotify-fe) · [BE](https://github.com/ladailoc/spotify-be)) | React · TypeScript · Zustand · Express · Socket.IO | Real-time playback activity, Clerk auth, shadcn/ui, Cloudinary storage |
-| **Bird's Nest E-Commerce** ([FE](https://github.com/ladailoc/Edible_Bird-s_Nest_Shop_FE) · [BE](https://github.com/ladailoc/Edible_Bird-s_Nest_Shop_BE)) | C# / .NET Core · Docker Compose · React · Redux Toolkit | JWT auth, EF migrations, containerized backend, Ant Design / MUI |
-| **Competitive Programming** ([CSES](https://github.com/ladailoc/CSES_Solutions) · [Olympic](https://github.com/ladailoc/olympic-training)) | C++ (159+ `.cpp` solutions) | Dynamic programming, graphs, trees, sorting &amp; searching |
-| **OOP &amp; SOLID Practice** ([SOLID](https://github.com/ladailoc/student_management_solid)) | Java | Clean OOP decomposition and SOLID design principles |
-
-</details>
-
-<br>
-
-<div align="center">
   <a href="https://github.com/ladailoc?tab=repositories">
-    <img src="https://img.shields.io/badge/OPEN%20MISSION%20ARCHIVE-VIEW%20ALL%20REPOSITORIES-0B1224?style=for-the-badge&logo=github&logoColor=55E7FF&labelColor=071426" alt="View all repositories">
+    <img src="https://img.shields.io/badge/GitHub-Repositories-161B22?style=flat-square&logo=github&logoColor=white" alt="Repositories" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=ladailoc&color=1f6feb&style=flat-square&label=Views" alt="Profile Views" />
+</p>
+
 </div>
 
-<img src="./assets/orbit-divider.svg" width="100%" alt="Section divider">
+---
 
-<h2><code>04 // FLIGHT SYSTEMS</code></h2>
+### `Developer.java`
 
-<img src="./assets/tech-orbit.svg" width="100%" alt="Technology systems map">
+```java
+public record Developer(
+    String name,
+    String education,
+    String focus,
+    List<String> stack,
+    List<String> engineeringPractices
+) {
+    public static Developer ladailoc() {
+        return new Developer(
+            "La Đại Lộc",
+            "B.Eng. Software Engineering — Quy Nhon University",
+            "Java Backend & Full-Stack Systems",
+            List.of("Java 21", "Spring Boot", "PostgreSQL", "Flyway", "Next.js", "TypeScript", "Python"),
+            List.of("Modular Monolith", "ArchUnit Boundaries", "Testcontainers", "Durable Outbox", "C++ DSA")
+        );
+    }
+}
+```
 
-<table>
-<tr>
-<td width="25%" valign="top">
+---
 
-<h3><code>BACKEND &amp; RUNTIME</code></h3>
-<ul>
-  <li>Java 21 / 17</li>
-  <li>Spring Boot 3.5 / 4</li>
-  <li>Spring Security &amp; JWT</li>
-  <li>JPA / Hibernate</li>
-  <li>Python (FastAPI)</li>
-  <li>Node.js / Express</li>
-</ul>
+### Tech Stack
 
-</td>
-<td width="25%" valign="top">
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,redis,mongodb,docker,git,ts,nextjs,react,tailwind,nodejs,express,python,fastapi,cpp,cs,dotnet,postman&perline=10" alt="Tech Stack" />
+</div>
 
-<h3><code>DATA &amp; PERSISTENCE</code></h3>
-<ul>
-  <li>PostgreSQL 17</li>
-  <li>MySQL 8</li>
-  <li>Flyway Migrations</li>
-  <li>MongoDB</li>
-  <li>Redis</li>
-  <li>UTC &amp; Query Tuning</li>
-</ul>
+---
 
-</td>
-<td width="25%" valign="top">
+### Selected Projects & Code Highlights
 
-<h3><code>FRONTEND &amp; VISUAL</code></h3>
-<ul>
-  <li>Next.js (App Router)</li>
-  <li>React 19 &amp; TypeScript</li>
-  <li>React Flow (@xyflow)</li>
-  <li>TanStack Query</li>
-  <li>Tailwind CSS / shadcn</li>
-  <li>Recharts</li>
-</ul>
+| Repository | Stack | Engineering Highlights | Live Repo Stats |
+| :--- | :--- | :--- | :--- |
+| [**`workflow_builder`**](https://github.com/ladailoc/workflow_builder)<br><sub>[Architecture](https://github.com/ladailoc/workflow_builder/blob/master/docs/architecture.md) · [Tests](https://github.com/ladailoc/workflow_builder/tree/master/backend/src/test/java/com/fpt/workflow) · [Migrations](https://github.com/ladailoc/workflow_builder/tree/master/backend/src/main/resources/db/migration)</sub> | `Java 21` `Spring Boot 3.5` `PostgreSQL 17` `Flyway` `Next.js 16` `React Flow` `TanStack Query` | 12-package **modular monolith** enforced by **ArchUnit** (744 Java & 114 TS files); token-driven DAG engine, parallel/join, SLA, rework, durable outbox/jobs, SSRF connector guard, **Testcontainers** & **Vitest**. | ![Top Lang](https://img.shields.io/github/languages/top/ladailoc/workflow_builder?style=flat-square&color=b07219)<br>![Last Commit](https://img.shields.io/github/last-commit/ladailoc/workflow_builder?style=flat-square&color=1f6feb)<br>![Repo Size](https://img.shields.io/github/repo-size/ladailoc/workflow_builder?style=flat-square&color=2da44e) |
+| [**`KLTN`**](https://github.com/ladailoc/KLTN)<br><sub>Graduation Thesis (`Driver Behavior Hybrid`)</sub> | `Python` `FastAPI` `YOLOv11m` `MediaPipe` `PyTorchVideo` `SQLAlchemy` `React 19` `Recharts` | Edge-cloud real-time driver behavior monitoring pipeline combining computer vision inference with a live telemetry dashboard. | ![Top Lang](https://img.shields.io/github/languages/top/ladailoc/KLTN?style=flat-square&color=3572A5)<br>![Last Commit](https://img.shields.io/github/last-commit/ladailoc/KLTN?style=flat-square&color=1f6feb)<br>![Repo Size](https://img.shields.io/github/repo-size/ladailoc/KLTN?style=flat-square&color=2da44e) |
+| [**`opsflow`**](https://github.com/ladailoc/opsflow)<br><sub>[Project Docs](https://github.com/ladailoc/opsflow/tree/dev/docs)</sub> | `Java 21` `Spring Boot 4.1` `Flyway` `Next.js` `TypeScript` `Tailwind CSS` | Internal IT support ticketing & progress tracking platform delivered via structured WBS, QA specs, and PR feature workflow. | ![Top Lang](https://img.shields.io/github/languages/top/ladailoc/opsflow?style=flat-square&color=3178c6)<br>![Last Commit](https://img.shields.io/github/last-commit/ladailoc/opsflow?style=flat-square&color=1f6feb)<br>![Repo Size](https://img.shields.io/github/repo-size/ladailoc/opsflow?style=flat-square&color=2da44e) |
+| [**`digital-library-system`**](https://github.com/ladailoc/digital-library-system) | `Java 17` `Spring Boot` `Spring Security 6` `MySQL 8` `Thymeleaf` `H2` | Role-based access control (`ADMIN`, `LIBRARIAN`, `MEMBER`), catalog search, stateful borrowing workflow, and integration tests. | ![Top Lang](https://img.shields.io/github/languages/top/ladailoc/digital-library-system?style=flat-square&color=b07219)<br>![Last Commit](https://img.shields.io/github/last-commit/ladailoc/digital-library-system?style=flat-square&color=1f6feb)<br>![Repo Size](https://img.shields.io/github/repo-size/ladailoc/digital-library-system?style=flat-square&color=2da44e) |
+| [**`personal-calendar-system`**](https://github.com/ladailoc/personal-calendar-system-be) ([FE](https://github.com/ladailoc/personal-calendar-system-fe))<br>[**`spotify-fullstack`**](https://github.com/ladailoc/spotify-be) ([FE](https://github.com/ladailoc/spotify-fe)) | `TypeScript` `React` `Node.js` `Express` `MongoDB` `Socket.IO` | OAuth 2.0 (Google/Facebook), JWT auth, rate limiting, Cloudinary storage, real-time Socket.IO events, Zustand & shadcn/ui. | ![Stars](https://img.shields.io/github/stars/ladailoc/spotify-be?style=flat-square&color=e3b341)<br>![Last Commit](https://img.shields.io/github/last-commit/ladailoc/personal-calendar-system-be?style=flat-square&color=1f6feb) |
+| [**`Edible_Bird-s_Nest_Shop`**](https://github.com/ladailoc/Edible_Bird-s_Nest_Shop_BE) ([FE](https://github.com/ladailoc/Edible_Bird-s_Nest_Shop_FE)) | `C#` `.NET Core` `Docker Compose` `JWT` `React` `Redux Toolkit` | Containerized e-commerce backend with EF migrations, JWT auth, and Ant Design / Material UI storefront. | ![Top Lang](https://img.shields.io/github/languages/top/ladailoc/Edible_Bird-s_Nest_Shop_BE?style=flat-square&color=178600)<br>![Stars](https://img.shields.io/github/stars/ladailoc/Edible_Bird-s_Nest_Shop_BE?style=flat-square&color=e3b341) |
+| [**`CSES_Solutions`**](https://github.com/ladailoc/CSES_Solutions) · [**`olympic-training`**](https://github.com/ladailoc/olympic-training) · [**`SOLID`**](https://github.com/ladailoc/student_management_solid) | `C++` `Java` | **159+ C++ algorithmic solutions** (`71` CSES + `88` Olympic training covering DP, Graphs, Trees, Sorting & Searching) + Java OOP/SOLID. | ![Top Lang](https://img.shields.io/github/languages/top/ladailoc/CSES_Solutions?style=flat-square&color=f34b7d)<br>![Stars](https://img.shields.io/github/stars/ladailoc/CSES_Solutions?style=flat-square&color=e3b341) |
 
-</td>
-<td width="25%" valign="top">
+---
 
-<h3><code>QUALITY &amp; INFRA</code></h3>
-<ul>
-  <li>ArchUnit &amp; JUnit 5</li>
-  <li>Testcontainers</li>
-  <li>Vitest &amp; ESLint</li>
-  <li>Docker &amp; Compose</li>
-  <li>Spotless / Prettier</li>
-  <li>Git PR Workflows</li>
-</ul>
-
-</td>
-</tr>
-</table>
-
-<img src="./assets/orbit-divider.svg" width="100%" alt="Section divider">
-
-<h2><code>05 // CURRENT TRAJECTORY</code></h2>
-
-<pre>
-NOW   ──► Building modular Java backends, workflow engines &amp; full-stack TypeScript systems
-NEXT  ──► Contributing to high-reliability production teams with strong code review &amp; testing culture
-LATER ──► Designing distributed, observable, and fault-tolerant backend platforms
-</pre>
-
-<p>
-I am open to <strong>Java Backend / Full-Stack Software Engineer</strong> opportunities where I can
-contribute clean, well-tested code, collaborate closely with senior engineers, and take ownership
-of real production features.
-</p>
+### GitHub Analytics
 
 <div align="center">
 
-<br>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ladailoc&theme=github_dark" alt="GitHub Profile Summary" width="100%" />
 
-<a href="mailto:ladailoc9a3@gmail.com">
-  <img src="https://img.shields.io/badge/INITIATE%20CONTACT-SEND%20EMAIL-0B1224?style=for-the-badge&logo=gmail&logoColor=55E7FF&labelColor=071426" alt="Send email">
-</a>
+<br/><br/>
 
-<br><br>
-
-<img src="./assets/mission-footer.svg" width="100%" alt="Ready for production missions">
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=ladailoc&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Stats" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://streak-stats.demolab.com?user=ladailoc&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ladailoc&theme=github_dark" alt="Most Commit Language" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ladailoc&theme=github_dark" alt="Repos per Language" width="100%" />
+    </td>
+  </tr>
+</table>
 
 </div>
