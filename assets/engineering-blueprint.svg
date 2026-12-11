@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering Depth &amp; Systems Blueprint</title>
+  <desc id="desc">Three engineering pillars demonstrated across La Dai Loc's repositories: Modular Architecture, Reliability &amp; Persistence, and Security &amp; Algorithmic Foundations.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b17"/>
+      <stop offset="1" stop-color="#0b1730"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#3de7ff"/>
+      <stop offset="1" stop-color="#5b7cff"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="1">
+      <stop offset="0" stop-color="#50f5a6"/>
+      <stop offset="1" stop-color="#28c6ff"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" x2="1">
+      <stop offset="0" stop-color="#c084fc"/>
+      <stop offset="1" stop-color="#ff6f91"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7cb7ff" stroke-opacity=".05"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="330" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="24" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="328" rx="23" fill="none" stroke="#3de7ff" stroke-opacity=".22"/>
+
+  <text x="42" y="44" fill="#8eeeff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2.6">ENGINEERING BLUEPRINT // VERIFIED IN PRODUCTION-STYLE CODEBASES</text>
+
+  <!-- Pillar 1 -->
+  <g transform="translate(42 68)">
+    <rect width="352" height="226" rx="16" fill="#071327" stroke="#3de7ff" stroke-opacity=".4"/>
+    <rect x="0" y="0" width="352" height="5" rx="3" fill="url(#g1)"/>
+    <text x="22" y="34" fill="#3de7ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.6">01 // ARCHITECTURE</text>
+    <text x="22" y="64" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">Modular Monolith</text>
+    <line x1="22" y1="80" x2="330" y2="80" stroke="#3de7ff" stroke-opacity=".2"/>
+    <text x="22" y="108" fill="#cfe4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">▸ 12 bounded domain packages</text>
+    <text x="22" y="135" fill="#cfe4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">▸ ArchUnit cycle &amp; boundary gates</text>
+    <text x="22" y="162" fill="#cfe4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">▸ Command-driven /api/v1 REST</text>
+    <text x="22" y="189" fill="#cfe4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">▸ Token-routed DAG workflow runtime</text>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g transform="translate(424 68)">
+    <rect width="352" height="226" rx="16" fill="#071327" stroke="#50f5a6" stroke-opacity=".4"/>
+    <rect x="0" y="0" width="352" height="5" rx="3" fill="url(#g2)"/>
+    <text x="22" y="34" fill="#50f5a6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.6">02 // RELIABILITY &amp; DATA</text>
+    <text x="22" y="64" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">Durable Persistence</text>
+    <line x1="22" y1="80" x2="330" y2="80" stroke="#50f5a6" stroke-opacity=".2"/>
+    <text x="22" y="108" fill="#cfe4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">▸ Flyway versioned schema evolution</text>
+    <text x="22" y="135" fill="#cfe4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">▸ PostgreSQL 17 &amp; UTC TIMESTAMPTZ</text>
+    <text x="22" y="162" fill="#cfe4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">▸ Durable outbox, jobs &amp; SLA engine</text>
+    <text x="22" y="189" fill="#cfe4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">▸ Testcontainers IT + Vitest suites</text>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g transform="translate(806 68)">
+    <rect width="352" height="226" rx="16" fill="#071327" stroke="#c084fc" stroke-opacity=".4"/>
+    <rect x="0" y="0" width="352" height="5" rx="3" fill="url(#g3)"/>
+    <text x="22" y="34" fill="#c084fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.6">03 // SECURITY &amp; CS</text>
+    <text x="22" y="64" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">Defensible &amp; Algorithmic</text>
+    <line x1="22" y1="80" x2="330" y2="80" stroke="#c084fc" stroke-opacity=".2"/>
+    <text x="22" y="108" fill="#cfe4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">▸ JWT, OAuth2 &amp; Spring Security RBAC</text>
+    <text x="22" y="135" fill="#cfe4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">▸ SSRF URL guard &amp; data masking</text>
+    <text x="22" y="162" fill="#cfe4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">▸ 159+ C++ solutions (CSES · Olympic)</text>
+    <text x="22" y="189" fill="#cfe4ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">▸ Spotless, ESLint &amp; CI quality gates</text>
+  </g>
+</svg>

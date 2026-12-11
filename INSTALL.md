@@ -1,6 +1,4 @@
-# Cách cài đặt đúng
-
-Repository profile phải có cấu trúc:
+# Cấu trúc Profile Repository
 
 ```text
 ladailoc/
@@ -8,21 +6,21 @@ ladailoc/
 └── assets/
     ├── mission-header.svg
     ├── orbit-divider.svg
+    ├── engineering-blueprint.svg
     ├── tech-orbit.svg
-    ├── project-nihongo.svg
+    ├── project-workflow.svg
+    ├── project-kltn.svg
     ├── project-library.svg
+    ├── project-opsflow.svg
     ├── project-calendar.svg
     ├── project-spotify.svg
     └── mission-footer.svg
 ```
 
-Không sao chép phần chữ đã được render trong ChatGPT/GitHub Preview.
-Hãy dùng trực tiếp file README.md trong gói này.
-
-Sau đó:
+Push lên GitHub:
 
 ```bash
-git add README.md assets
-git commit -m "fix: upload profile assets and restore markdown"
+git add README.md assets INSTALL.md
+git commit -m "feat: upgrade profile README and showcase architecture depth"
 git push origin main
 ```
